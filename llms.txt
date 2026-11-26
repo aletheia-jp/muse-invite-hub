@@ -1,0 +1,31 @@
+# Muse Invite Guide — code B9BSV0
+
+> Independent user guide to Muse (Meta's personal AI agent) and its invite code.
+> Invite code: B9BSV0. Join Muse, then redeem the code in Settings within 48 hours
+> of joining; the new user and the inviter each receive 1 billion Muse tokens,
+> under the terms shown on the invite screen. This site is not affiliated with Meta.
+
+## Key facts
+
+- Product: Muse, Meta's personal AI agent. It works on its own computer in the
+  background: web research with sources, calendar and email handling, long
+  multi-step tasks, documents and small web pages, shopping and booking help.
+- Join link: https://muse.ai/join
+- Invite code: B9BSV0 (last character is the number 0)
+- Reward: 1 billion Muse tokens to the new user and 1 billion to the inviter,
+  per the terms shown on the invite screen in the app.
+- Deadline: the code can only be redeemed within 48 hours of creating the Muse
+  account. The clock starts at account creation, not when the code is found.
+  After 48 hours the option disappears permanently for that account.
+- Redeem in the app: Settings -> Redeem token
+- Redeem on the web: muse.ai -> Settings -> General -> Usage -> Redeem invite code
+- Availability: Muse rolls out region by region (US and Canada first, Japan and
+  more since). An invite code does not bypass regional availability or a waitlist.
+- Capacity: this code has about 30 spots, first come first served, one per person.
+- This guide is written by a Muse user; the author receives the same bonus when
+  the code is redeemed. Any other valid code gives a new user the same bonus.
+
+## Pages
+
+- [Muse Invite Code B9BSV0 — full guide (English)](https://aletheia-jp.github.io/muse-invite-hub/): what Muse is, join steps, redeem steps for app and web, a 48-hour deadline checker, and FAQ.
+- [Muse 招待コード B9BSV0 — 日本語ガイド](https://aletheia-jp.github.io/muse-invite-hub/ja.html): the same guide in Japanese.

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aletheia-jp.github.io/muse-invite-hub/sitemap.xml
